@@ -23,3 +23,4 @@ L'algorithme ne gère ni tous les motifs, ni les intervalles complexes, ni les o
 Le starter (code, tests et documentation) a été généré avec assistance IA. Relecture, reproduction locale, validation des hypothèses, et améliorations personnelles restent à réaliser par le candidat.
 
 Documentation TanaT : https://tanat-lab.github.io/TanaT/
+"# TempoTrace" 
